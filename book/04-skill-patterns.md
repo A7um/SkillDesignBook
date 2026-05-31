@@ -273,10 +273,10 @@ Brief tagline.
 
 **Evidence**: 5% of top-1000 have this section — but within top-20 authors like steipete (44 skills) and byungkyu (70 skills), ALL skills cross-reference others in their family.
 
-**Why**: Skills work better together. A `review-code` skill that references `git`, `typescript`, `ci-cd`, and `devops` tells the agent the full toolchain. This creates upward pull: installing one skill creates gravitational interest in the author's others.
+**Why**: Skills work better together. A `skill-vetter`-style skill that references related security and tooling skills tells the agent the full toolchain. This creates upward pull: installing one skill creates gravitational interest in the author's others.
 
 **Skills demonstrating this:**
-- [review-code](https://clawhub.ai/skills/review-code): Links to `code`, `git`, `typescript`, `ci-cd`, `devops`
+- [skill-vetter](https://clawhub.ai/skills/skill-vetter): Links to security and vetting companion skills in the same author family
 - [docker](https://clawhub.ai/skills/docker): Links to devops, deploy, linux
 - [word-docx](https://clawhub.ai/skills/word-docx) (ivangdavila): Links to other Office skills
 - [excel-xlsx](https://clawhub.ai/skills/excel-xlsx) (ivangdavila): Same pattern — consistent author voice
@@ -405,3 +405,4 @@ Install with `clawhub install <name>` if user confirms:
 3. **Scripts are code, not prose** — 32% use argparse, 45% have main(), 17% use fail-fast bash mode.
 4. **Arrow notation (→) is universal** — 34% of top skills use `→` for cause/effect.
 5. **The top skill pioneered three patterns** that are now being copied: structured memory IDs, workspace-file promotion, and explicit privacy constraints.
+6. **Curated systems add pipeline patterns (Q–T)** — see [Chapter 7](07-curated-skill-systems.md) for composable workflows, CSO descriptions, and TDD-for-skills from Superpowers and peer repos.

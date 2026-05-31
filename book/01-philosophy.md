@@ -77,7 +77,7 @@ Then offers another mindset reframe:
 
 > **Install nothing, run no scripts.** All data collection is done exclusively through native git commands (`git log`, `git shortlog`, `git diff --stat`, etc.). The AI is responsible for interpretation and evaluation.
 
-[academic-deep-research](https://clawhub.ai/skills/academic-deep-research) (17K downloads) declares:
+[academic-deep-research](https://clawhub.ai/skills/academic-deep-research) (formerly top-1,000; reference-class framing):
 
 > This is an investigation framework, **not a black-box API wrapper**.
 

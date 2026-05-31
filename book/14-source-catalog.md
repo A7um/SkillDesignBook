@@ -131,8 +131,8 @@ Every claim in this book links to a primary source. Use this catalog to jump dir
 | Skill | URL | Pattern / Notes |
 |-------|-----|-----------------|
 | ClawHub Skills Hub (sorted by downloads) | [clawhub.ai/skills?sort=downloads](https://clawhub.ai/skills?sort=downloads) | 3,286 skills, 1.5M+ total downloads |
-| `review-code` (ClawHub, 473 downloads) | [clawhub.ai](https://clawhub.ai/skills/review-code), [raw SKILL.md](https://raw.githubusercontent.com/openclaw/skills/main/skills/review-code/SKILL.md) | Risk-first code review, 8 reference files, memory architecture, severity+confidence calibration |
-| `solo-review` (ClawHub, 645 downloads) | [clawhub.ai](https://clawhub.ai/skills/solo-review) | 12-dimension quality gate (tests, lint, build, security, acceptance, code quality, plan, logs, principles, commits, docs, visual), SHIP/FIX/BLOCK verdict, rationalizations catalog, per-stack commands |
+| `review-code` (reference-class; not in current top-1,000) | [clawhub.ai](https://clawhub.ai/skills/review-code), [raw SKILL.md](https://raw.githubusercontent.com/openclaw/skills/main/skills/review-code/SKILL.md) | Risk-first code review, 8 reference files, memory architecture, severity+confidence calibration |
+| `solo-review` (reference-class; not in current top-1,000) | [clawhub.ai](https://clawhub.ai/skills/solo-review) | 12-dimension quality gate (tests, lint, build, security, acceptance, code quality, plan, logs, principles, commits, docs, visual), SHIP/FIX/BLOCK verdict, rationalizations catalog, per-stack commands |
 | `skill-reviewer` (ClawHub) | [raw SKILL.md](https://raw.githubusercontent.com/openclaw/skills/main/skills/gitgoodordietrying/skill-reviewer/SKILL.md) | 53-point scoring rubric, structural checklist, description audit, example density/quality metrics, common defects catalog |
 | OpenClaw `github` skill | [raw SKILL.md](https://raw.githubusercontent.com/openclaw/openclaw/main/skills/github/SKILL.md) | ✅/❌ When to Use / NOT sections, common commands with JSON output, PR review + issue triage templates |
 | OpenClaw `gh-issues` skill | [raw SKILL.md](https://raw.githubusercontent.com/openclaw/openclaw/main/skills/gh-issues/SKILL.md) | 6-phase orchestrator, flag reference table, sub-agent spawning with full prompt template, claims-based dedup, fork mode, cron mode |
@@ -145,7 +145,19 @@ Every claim in this book links to a primary source. Use this catalog to jump dir
 
 ---
 
-## Academic Papers
+## Curated Skill Systems & Methodology Bundles
+
+| Source | URL | Topics |
+|--------|-----|--------|
+| Superpowers (obra) | [github.com/obra/superpowers](https://github.com/obra/superpowers) | Composable workflow skills, mandatory invocation, plugin install (Cursor, Codex, Claude, Gemini, Copilot), TDD-for-skills |
+| Superpowers — `using-superpowers` | [raw SKILL.md](https://raw.githubusercontent.com/obra/superpowers/main/skills/using-superpowers/SKILL.md) | Bootstrap skill: invoke before any action, priority order vs user instructions |
+| Superpowers — `writing-skills` | [raw SKILL.md](https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/SKILL.md) | CSO (description triggers-only), TDD for skill authoring, rationalization tables |
+| Superpowers — `subagent-driven-development` | [raw SKILL.md](https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/SKILL.md) | Per-task subagents, two-stage review (spec then quality), terminal workflow states |
+| Superpowers — `brainstorming` | [raw SKILL.md](https://raw.githubusercontent.com/obra/superpowers/main/skills/brainstorming/SKILL.md) | Design-before-code gate, approval checkpoints, hands off to writing-plans |
+| Superpowers release announcement | [blog.fsck.com/2025/10/09/superpowers](https://blog.fsck.com/2025/10/09/superpowers/) | Methodology intent, subagent-driven development, evidence over claims |
+| SkillDesignBook UPDATE_GUIDE | [UPDATE_GUIDE.md](../UPDATE_GUIDE.md) | Two-layer book refresh: `scripts/research.py` + agent worklist |
+
+---
 
 | Paper | URL | Key Finding |
 |-------|-----|-------------|

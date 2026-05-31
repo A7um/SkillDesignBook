@@ -17,6 +17,10 @@
 
 - [Top 1,000 Downloaded Skills — Data-Driven Analysis](06-top1000-analysis.md)
 
+# Part IV: Curated Systems
+
+- [Curated Skill Systems — Superpowers, Lifecycle Stacks, and Methodology Bundles](07-curated-skill-systems.md)
+
 # Reference
 
 - [Source Catalog — 110+ Hyperlinked References](14-source-catalog.md)

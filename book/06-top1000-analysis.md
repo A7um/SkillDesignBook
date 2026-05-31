@@ -2,6 +2,8 @@
 
 This chapter presents findings from analyzing the **actual top 1,000 most-downloaded skills on ClawHub** (by download count from the [ClawHub API](https://clawhub.atomicbot.ai/api/skills?sort=downloads&dir=desc)), cross-referenced with their SKILL.md files in the [openclaw/skills](https://github.com/openclaw/skills) repository (58,593 skills total).
 
+> **Snapshot note:** Download counts in §6.1 are from the **2026-05-31** API run (`research/snapshots/2026-05-31.json`). Structural columns (lines, sections, scripts) are from the **2026-04-19** corpus pass (990 matched SKILL.md files) unless marked —. Re-run `python3 scripts/research.py` after cloning the skills repo to refresh both layers. See [UPDATE_GUIDE.md](../UPDATE_GUIDE.md).
+
 ### Methodology
 
 1. Queried the ClawHub API for the top 1,000 skills sorted by download count
@@ -15,28 +17,28 @@ This chapter presents findings from analyzing the **actual top 1,000 most-downlo
 
 | Rank | Skill | Downloads | Lines | Sections | Code Blocks | Scripts | Refs |
 |------|-------|-----------|-------|----------|-------------|---------|------|
-| 1 | [self-improving-agent](https://clawhub.ai/skills/self-improving-agent) | 398,524 | 645 | 25 | 21 | 3 | 3 |
-| 2 | [skill-vetter](https://clawhub.ai/skills/skill-vetter) | 212,949 | 139 | 6 | 5 | 0 | 0 |
-| 3 | [ontology](https://clawhub.ai/skills/ontology) | 167,234 | 233 | 12 | 13 | 1 | 2 |
-| 4 | [self-improving](https://clawhub.ai/skills/self-improving) | 166,829 | 251 | 14 | 4 | 0 | 0 |
-| 5 | [github](https://clawhub.ai/skills/github) | 160,019 | 48 | 3 | 6 | 0 | 0 |
-| 6 | [gog](https://clawhub.ai/skills/gog) | 158,020 | 37 | 0 | 0 | 0 | 0 |
-| 7 | [proactive-agent](https://clawhub.ai/skills/proactive-agent) | 145,053 | 633 | 32 | 9 | 1 | 2 |
-| 8 | [weather](https://clawhub.ai/skills/weather) | 136,298 | 50 | 2 | 4 | 0 | 0 |
-| 9 | [multi-search-engine](https://clawhub.ai/skills/multi-search-engine) | 122,353 | 155 | 11 | 1 | 0 | 2 |
-| 10 | [polymarket-trade](https://clawhub.ai/skills/polymarket-trade) | 121,966 | 252 | 9 | 15 | 1 | 0 |
-| 11 | [pollyreach](https://clawhub.ai/skills/pollyreach) | 95,510 | 547 | 11 | 14 | 6 | 0 |
-| 12 | [humanizer](https://clawhub.ai/skills/humanizer) | 92,489 | 438 | 11 | 0 | 0 | 0 |
-| 13 | [nano-pdf](https://clawhub.ai/skills/nano-pdf) | 92,486 | 21 | 1 | 1 | 0 | 0 |
-| 14 | [agent-browser](https://clawhub.ai/skills/agent-browser-clawdbot) | 91,547 | 207 | 9 | 17 | 0 | 0 |
-| 15 | [nano-banana-pro](https://clawhub.ai/skills/nano-banana-pro) | 87,867 | 131 | 11 | 4 | 1 | 0 |
-| 16 | [tavily-search](https://clawhub.ai/skills/openclaw-tavily-search) | 83,383 | 49 | 4 | 1 | 1 | 0 |
-| 17 | [obsidian](https://clawhub.ai/skills/obsidian) | 83,200 | 56 | 2 | 0 | 0 | 0 |
-| 18 | [admapix](https://clawhub.ai/skills/admapix) | 81,113 | 480 | 11 | 13 | 0 | 7 |
-| 19 | [baidu-search](https://clawhub.ai/skills/baidu-search) | 79,770 | 64 | 5 | 2 | 1 | 1 |
-| 20 | [sonoscli](https://clawhub.ai/skills/sonoscli) | 78,572 | 27 | 0 | 0 | 0 | 0 |
+| 1 | [self-improving-agent](https://clawhub.ai/skills/self-improving-agent) | 453,390 | 645 | 25 | 21 | 3 | 3 |
+| 2 | [skill-vetter](https://clawhub.ai/skills/skill-vetter) | 251,759 | 139 | 6 | 5 | 0 | 0 |
+| 3 | [polymarket-trade](https://clawhub.ai/skills/polymarket-trade) | 221,043 | 252 | 9 | 15 | 1 | 0 |
+| 4 | [self-improving](https://clawhub.ai/skills/self-improving) | 194,755 | 251 | 14 | 4 | 0 | 0 |
+| 5 | [ontology](https://clawhub.ai/skills/ontology) | 186,501 | 233 | 12 | 13 | 1 | 2 |
+| 6 | [github](https://clawhub.ai/skills/github) | 186,069 | 48 | 3 | 6 | 0 | 0 |
+| 7 | [gog](https://clawhub.ai/skills/gog) | 182,224 | 37 | 0 | 0 | 0 | 0 |
+| 8 | [skillscan](https://clawhub.ai/skills/skillscan) | 177,193 | — | — | — | — | — |
+| 9 | [proactive-agent](https://clawhub.ai/skills/proactive-agent) | 165,337 | 633 | 32 | 9 | 1 | 2 |
+| 10 | [weather](https://clawhub.ai/skills/weather) | 157,557 | 50 | 2 | 4 | 0 | 0 |
+| 11 | [multi-search-engine](https://clawhub.ai/skills/multi-search-engine) | 148,697 | 155 | 11 | 1 | 0 | 2 |
+| 12 | [admapix](https://clawhub.ai/skills/admapix) | 130,156 | 480 | 11 | 13 | 0 | 7 |
+| 13 | [humanizer](https://clawhub.ai/skills/humanizer) | 116,948 | 438 | 11 | 0 | 0 | 0 |
+| 14 | [agent-browser](https://clawhub.ai/skills/agent-browser-clawdbot) | 114,269 | 207 | 9 | 17 | 0 | 0 |
+| 15 | [nano-pdf](https://clawhub.ai/skills/nano-pdf) | 110,443 | 21 | 1 | 1 | 0 | 0 |
+| 16 | [nano-banana-pro](https://clawhub.ai/skills/nano-banana-pro) | 101,065 | 131 | 11 | 4 | 1 | 0 |
+| 17 | [obsidian](https://clawhub.ai/skills/obsidian) | 100,119 | 56 | 2 | 0 | 0 | 0 |
+| 18 | [pollyreach](https://clawhub.ai/skills/pollyreach) | 98,700 | 547 | 11 | 14 | 6 | 0 |
+| 19 | [tavily-search](https://clawhub.ai/skills/openclaw-tavily-search) | 96,517 | 49 | 4 | 1 | 1 | 0 |
+| 20 | [auto-updater](https://clawhub.ai/skills/auto-updater) | 92,226 | — | — | — | — | — |
 
-**Key observation**: Download count does NOT correlate with skill quality. The #1 skill (`self-improving-agent`, 398K downloads, 645 lines, 25 sections, 3 scripts) is deeply structured. But #13 (`nano-pdf`, 92K downloads, 21 lines) and #20 (`sonoscli`, 78K downloads, 27 lines, zero sections) are minimal. High downloads often reflect early publication or viral sharing, not quality.
+**Key observation**: Download count does NOT correlate with skill quality. The #1 skill (`self-improving-agent`, 453K downloads, 645 lines, 25 sections, 3 scripts) is deeply structured. But #15 (`nano-pdf`, 110K downloads, 21 lines) and #20 (`auto-updater`, 92K downloads, structure pending) can be minimal. High downloads often reflect early publication or viral sharing, not quality. **New in top 20 since last cycle:** `skillscan` (#8), `auto-updater` (#20); `polymarket-trade` rose to #3.
 
 ---
 
@@ -193,10 +195,8 @@ The script is idempotent — safe to re-run. It creates files only if they don't
 **How**: Include `## Security & Privacy` or `## Trust` section. Declare: what data leaves, what's stored locally, what the skill does NOT do.
 
 **Skills demonstrating this:**
-- [skill-vetter](https://clawhub.ai/skills/skill-vetter) (212K dl): Complete vetting protocol with RED FLAGS checklist, risk classification (🟢/🟡/🔴/⛔), and structured vetting report
-- [proactive-agent](https://clawhub.ai/skills/proactive-agent) (145K dl): "Security Hardening — Skill installation vetting, agent network warnings, context leakage prevention"
-- [review-code](https://clawhub.ai/skills/review-code): External Endpoints table + Security & Privacy declaration
-- [github-actions](https://clawhub.ai/skills/github-actions): External Endpoints + Trust section
+- [skill-vetter](https://clawhub.ai/skills/skill-vetter) (251K downloads): Complete vetting protocol with RED FLAGS checklist, risk classification (🟢/🟡/🔴/⛔), and structured vetting report
+- [proactive-agent](https://clawhub.ai/skills/proactive-agent) (165K downloads): "Security Hardening — Skill installation vetting, agent network warnings, context leakage prevention"
 
 ### Pattern 30: Promotion / Escalation Rules (52/990 = 5.3%)
 
@@ -209,9 +209,8 @@ The script is idempotent — safe to re-run. It creates files only if they don't
 **Skills demonstrating this:**
 - [self-improving-agent](https://clawhub.ai/skills/self-improving-agent): Promotion table — behavioral patterns → `SOUL.md`, workflow improvements → `AGENTS.md`, tool gotchas → `TOOLS.md`
 - [proactive-agent](https://clawhub.ai/skills/proactive-agent): "Self-Improvement Guardrails — Safe evolution with ADL/VFM protocols"
-- [self-improving](https://clawhub.ai/skills/self-improving) (166K dl): Similar promotion pattern
+- [self-improving](https://clawhub.ai/skills/self-improving) (195K downloads): Similar promotion pattern
 - [coding](https://clawhub.ai/skills/coding): Style memory with explicit-only learning
-- [decide](https://clawhub.ai/skills/decide): Decision patterns with promotion gates
 
 ---
 

@@ -262,3 +262,4 @@ If the LLM generates wrong triggers or can't distinguish from similar skills, re
 5. Include behavioral contracts when the skill modifies state ("report first, ask before editing")
 6. Stay under 200 tokens — the description loads for every skill
 7. Test routing before testing the body
+8. **Do not summarize the workflow in the description** — triggers only; workflow belongs in the body (see [Chapter 7 §7.5 Pattern R](07-curated-skill-systems.md) — CSO / Superpowers `writing-skills`)
