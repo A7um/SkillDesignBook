@@ -17,6 +17,10 @@
 
 - [下载量前 1,000：统计与解读](06-top1000-analysis.md)
 
+# 第四部分：精选体系
+
+- [精选 Skill 体系 — Superpowers、生命周期栈与方法论整包](07-curated-skill-systems.md)
+
 # 参考资料
 
 - [来源目录（110+ 链接）](14-source-catalog.md)
